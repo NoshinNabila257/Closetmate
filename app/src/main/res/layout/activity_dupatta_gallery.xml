@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="220dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/dupatta1"
+            android:scaleType="centerCrop"/>
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="220dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/dupatta2"
+            android:scaleType="centerCrop"/>
+
+    </GridLayout>
+
+</ScrollView>

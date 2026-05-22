@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.closetmate">
+
+    <application
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <activity android:name=".WardrobeActivity"/>
+        <activity android:name=".AddActivity"/>
+        <activity android:name=".DashboardActivity"/>
+        <activity android:name=".LoginActivity"/>
+        <activity android:name=".PlannerActivity"/>
+        <activity android:name=".WeatherActivity"/>
+        <activity android:name=".OccasionActivity"/>
+        <activity android:name=".SuggestionActivity"/>
+        <activity android:name=".AlternativeActivity"/>
+        <activity android:name=".SavedActivity"/>
+        <activity android:name=".DetailsActivity"/>
+        <activity android:name=".ProfileActivity"/>
+        <activity android:name=".SettingsActivity"/>
+        <activity android:name=".AboutActivity"/>
+        <activity android:name=".TopGalleryActivity"/>
+        <activity android:name=".DupattaGalleryActivity"/>
+        <activity android:name=".FootwearGalleryActivity"/>
+        <activity android:name=".WatchGalleryActivity"/>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
